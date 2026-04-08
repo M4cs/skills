@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic Project Bootstrap"
+  short_description: "Scaffold agentic planning and delivery docs"
+  default_prompt: "Use $agentic-project-bootstrap to scaffold planning docs and AGENTS.md/CLAUDE.md for a new project."
